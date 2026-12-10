@@ -1,12 +1,12 @@
 {
-  "observed_at": "2026-12-09T05:39:49.792153+00:00",
+  "observed_at": "2026-12-10T09:31:11.432840+00:00",
   "status": "failed",
   "observations": 2,
   "sources": [
     {
       "source": "Bikebiz",
       "status": "failed",
-      "inventory_urls": 117,
+      "inventory_urls": 115,
       "candidates": 1,
       "observed": 0,
       "errors": [
@@ -17,7 +17,7 @@
     {
       "source": "Brisans",
       "status": "ok",
-      "inventory_urls": 237,
+      "inventory_urls": 244,
       "candidates": 2,
       "observed": 2,
       "errors": [],
@@ -26,20 +26,13 @@
     {
       "source": "Harley-Heaven",
       "status": "ok",
-      "inventory_urls": 249,
+      "inventory_urls": 247,
       "candidates": 0,
       "observed": 0,
       "errors": [],
       "accepted": 0
     }
   ],
-  "events": [
-    [
-      "NEW",
-      "Iron 1200",
-      16990,
-      "https://www.stock.brisans.com.au/used-bikes/for-sale/harley-davidson/iron-1200-xl1200ns/2020/sportster/4225614"
-    ]
-  ],
+  "events": [],
   "note": "Limited dealer coverage. Indexed/manual leads do not confirm availability. No automatic Bikesales, Gumtree or Facebook coverage without configured alert feeds."
 }
