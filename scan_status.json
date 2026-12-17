@@ -1,12 +1,12 @@
 {
-  "observed_at": "2026-12-16T09:29:30.480521+00:00",
+  "observed_at": "2026-12-17T01:46:03.791936+00:00",
   "status": "failed",
   "observations": 2,
   "sources": [
     {
       "source": "Bikebiz",
       "status": "failed",
-      "inventory_urls": 119,
+      "inventory_urls": 125,
       "candidates": 1,
       "observed": 0,
       "errors": [
