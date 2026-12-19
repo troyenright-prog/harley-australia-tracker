@@ -1,5 +1,5 @@
 {
-  "observed_at": "2026-12-19T00:25:54.007560+00:00",
+  "observed_at": "2026-12-19T23:50:45.592899+00:00",
   "status": "failed",
   "observations": 2,
   "sources": [
@@ -17,7 +17,7 @@
     {
       "source": "Brisans",
       "status": "ok",
-      "inventory_urls": 258,
+      "inventory_urls": 272,
       "candidates": 2,
       "observed": 2,
       "errors": [],
@@ -26,7 +26,7 @@
     {
       "source": "Harley-Heaven",
       "status": "ok",
-      "inventory_urls": 232,
+      "inventory_urls": 230,
       "candidates": 0,
       "observed": 0,
       "errors": [],
