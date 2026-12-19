@@ -1,12 +1,12 @@
 {
-  "observed_at": "2026-12-18T00:29:38.022412+00:00",
+  "observed_at": "2026-12-19T00:25:54.007560+00:00",
   "status": "failed",
   "observations": 2,
   "sources": [
     {
       "source": "Bikebiz",
       "status": "failed",
-      "inventory_urls": 125,
+      "inventory_urls": 121,
       "candidates": 1,
       "observed": 0,
       "errors": [
@@ -17,7 +17,7 @@
     {
       "source": "Brisans",
       "status": "ok",
-      "inventory_urls": 257,
+      "inventory_urls": 258,
       "candidates": 2,
       "observed": 2,
       "errors": [],
@@ -26,7 +26,7 @@
     {
       "source": "Harley-Heaven",
       "status": "ok",
-      "inventory_urls": 244,
+      "inventory_urls": 232,
       "candidates": 0,
       "observed": 0,
       "errors": [],
