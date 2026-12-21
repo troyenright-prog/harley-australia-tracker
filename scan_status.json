@@ -1,7 +1,7 @@
 {
-  "observed_at": "2026-12-19T23:50:45.592899+00:00",
+  "observed_at": "2026-12-21T00:22:12.332895+00:00",
   "status": "failed",
-  "observations": 2,
+  "observations": 1,
   "sources": [
     {
       "source": "Bikebiz",
@@ -16,12 +16,14 @@
     },
     {
       "source": "Brisans",
-      "status": "ok",
-      "inventory_urls": 272,
+      "status": "failed",
+      "inventory_urls": 271,
       "candidates": 2,
-      "observed": 2,
-      "errors": [],
-      "accepted": 2
+      "observed": 1,
+      "errors": [
+        "ValueError: https://www.stock.brisans.com.au/used-bikes/for-sale/harley-davidson/iron-1200-xl1200ns/2020/sportster/4225614/"
+      ],
+      "accepted": 1
     },
     {
       "source": "Harley-Heaven",
