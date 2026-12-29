@@ -1,5 +1,5 @@
 {
-  "observed_at": "2026-12-28T00:59:25.376209+00:00",
+  "observed_at": "2026-12-29T03:40:32.119920+00:00",
   "status": "failed",
   "observations": 1,
   "sources": [
@@ -17,7 +17,7 @@
     {
       "source": "Brisans",
       "status": "failed",
-      "inventory_urls": 273,
+      "inventory_urls": 272,
       "candidates": 2,
       "observed": 1,
       "errors": [
