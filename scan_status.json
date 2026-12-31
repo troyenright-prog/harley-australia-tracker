@@ -1,5 +1,5 @@
 {
-  "observed_at": "2026-12-30T01:51:16.614145+00:00",
+  "observed_at": "2026-12-31T01:41:12.353608+00:00",
   "status": "failed",
   "observations": 1,
   "sources": [
@@ -17,7 +17,7 @@
     {
       "source": "Brisans",
       "status": "failed",
-      "inventory_urls": 273,
+      "inventory_urls": 269,
       "candidates": 2,
       "observed": 1,
       "errors": [
@@ -35,6 +35,13 @@
       "accepted": 0
     }
   ],
-  "events": [],
+  "events": [
+    [
+      "PRICE REDUCTION",
+      "Seventy-Two",
+      15990,
+      "https://www.stock.brisans.com.au/used-bikes/for-sale/harley-davidson/seventy-two-xl1200v/2015/sportster/4128206"
+    ]
+  ],
   "note": "Limited dealer coverage. Indexed/manual leads do not confirm availability. No automatic Bikesales, Gumtree or Facebook coverage without configured alert feeds."
 }
